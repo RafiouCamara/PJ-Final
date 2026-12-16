@@ -1,3 +1,5 @@
+
+
 import requests
 cve_id = "CVE-2023-24488"
 url = f"https://cveawg.mitre.org/api/cve/{cve_id}"
